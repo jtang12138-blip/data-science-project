@@ -1,0 +1,39 @@
+{
+  "original_rows": 6497,
+  "filtered_rows": 6493,
+  "filter": "volatile acidity < 1.2",
+  "missing_cells": 0,
+  "quality_correlations": {
+    "fixed acidity": -0.07620615759496488,
+    "volatile acidity": -0.26292977171652804,
+    "citric acid": 0.08400783076203758,
+    "residual sugar": -0.03770276774301433,
+    "chlorides": -0.19951776324003362,
+    "free sulfur dioxide": 0.05439597254547945,
+    "total sulfur dioxide": -0.042842403017270415,
+    "density": -0.30587556698258744,
+    "pH": 0.02092153424865093,
+    "sulphates": 0.037997057966281084,
+    "alcohol": 0.4449504463883258,
+    "quality": 1.0
+  },
+  "sulfur_correlation": 0.7206065388803555,
+  "by_type": {
+    "n": {
+      "red": 1595,
+      "white": 4898
+    },
+    "mean_quality": {
+      "red": 5.638871473354232,
+      "white": 5.87790935075541
+    },
+    "mean_volatile_acidity": {
+      "red": 0.5257084639498433,
+      "white": 0.2782411188240098
+    }
+  },
+  "input_sha256": {
+    "winequality-red.csv": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "winequality-white.csv": "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+  }
+}
