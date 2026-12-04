@@ -1,0 +1,68 @@
+{
+  "method": "Descriptive Pearson correlation; no causal or significance claim",
+  "filter": "volatile acidity < 1.2",
+  "input_sha256": {
+    "winequality-red.csv": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "winequality-white.csv": "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+  },
+  "environment": {
+    "python": "3.14.6",
+    "pandas": "3.0.3"
+  },
+  "rows": [
+    {
+      "sample": "full",
+      "group": "pooled",
+      "n": 6497,
+      "alcohol_quality_r": 0.4443185200076545,
+      "volatile acidity_quality_r": -0.26569947761146817,
+      "density_quality_r": -0.3058579060694144,
+      "mean_volatile_acidity": 0.3396659996921656
+    },
+    {
+      "sample": "full",
+      "group": "red",
+      "n": 1599,
+      "alcohol_quality_r": 0.4761663240011354,
+      "volatile acidity_quality_r": -0.390557780264007,
+      "density_quality_r": -0.17491922778334867,
+      "mean_volatile_acidity": 0.5278205128205128
+    },
+    {
+      "sample": "full",
+      "group": "white",
+      "n": 4898,
+      "alcohol_quality_r": 0.4355747154613724,
+      "volatile acidity_quality_r": -0.19472296892113403,
+      "density_quality_r": -0.30712331273473004,
+      "mean_volatile_acidity": 0.27824111882400976
+    },
+    {
+      "sample": "filtered",
+      "group": "pooled",
+      "n": 6493,
+      "alcohol_quality_r": 0.44495044638832565,
+      "volatile acidity_quality_r": -0.2629297717165304,
+      "density_quality_r": -0.30587556698258983,
+      "mean_volatile_acidity": 0.3390312644386262
+    },
+    {
+      "sample": "filtered",
+      "group": "red",
+      "n": 1595,
+      "alcohol_quality_r": 0.4791810698021682,
+      "volatile acidity_quality_r": -0.3846832208577552,
+      "density_quality_r": -0.17771280408431572,
+      "mean_volatile_acidity": 0.5257084639498433
+    },
+    {
+      "sample": "filtered",
+      "group": "white",
+      "n": 4898,
+      "alcohol_quality_r": 0.4355747154613724,
+      "volatile acidity_quality_r": -0.19472296892113403,
+      "density_quality_r": -0.30712331273473004,
+      "mean_volatile_acidity": 0.27824111882400976
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+  sample  group    n  alcohol_quality_r  volatile acidity_quality_r  density_quality_r  mean_volatile_acidity
+    full pooled 6497           0.444319                   -0.265699          -0.305858               0.339666
+    full    red 1599           0.476166                   -0.390558          -0.174919               0.527821
+    full  white 4898           0.435575                   -0.194723          -0.307123               0.278241
+filtered pooled 6493           0.444950                   -0.262930          -0.305876               0.339031
+filtered    red 1595           0.479181                   -0.384683          -0.177713               0.525708
+filtered  white 4898           0.435575                   -0.194723          -0.307123               0.278241
